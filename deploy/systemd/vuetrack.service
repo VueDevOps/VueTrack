@@ -1,0 +1,18 @@
+[Unit]
+Description=VueTrack API (track.vu.je)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/vue/vuetrack/apps/api
+Environment=NODE_ENV=production
+EnvironmentFile=/vue/vuetrack/apps/api/.env
+ExecStart=/root/.nvm/versions/node/v24.22.1/bin/node dist/index.js
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

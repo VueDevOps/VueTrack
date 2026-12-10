@@ -1,0 +1,25 @@
+{
+  "name": "vuetrack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w @helthjem/api\" \"npm run dev -w @helthjem/web\"",
+    "dev:api": "npm run dev -w @helthjem/api",
+    "dev:web": "npm run dev -w @helthjem/web",
+    "build": "npm run build -w @helthjem/api && npm run build -w @helthjem/web",
+    "start": "npm run start -w @helthjem/api",
+    "db:generate": "npm run db:generate -w @helthjem/api",
+    "db:migrate": "npm run db:migrate -w @helthjem/api",
+    "vapid:generate": "npm run vapid:generate -w @helthjem/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

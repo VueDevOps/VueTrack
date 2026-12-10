@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545385473313",
+    "project_id": "vuetrack-app",
+    "storage_bucket": "vuetrack-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545385473313:android:035f1ea26525d4332b0a60",
+        "android_client_info": {
+          "package_name": "je.vu.vuetrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9JnM7NhrRjQJ7KDGd6SEWE1dOEhgdrXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
