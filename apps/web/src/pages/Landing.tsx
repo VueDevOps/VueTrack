@@ -13,7 +13,7 @@ export function Landing() {
       </h1>
       <p>
         Save parcel references, watch status changes, and get alerts when
-        something moves — magic-link sign-in, no passwords.
+        something moves. Sign in with email, no passwords.
       </p>
       <div className="cta-row">
         <Link className="btn" to="/sign-in">
